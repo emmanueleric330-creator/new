@@ -1,0 +1,446 @@
+body{
+ margin: 0;
+ padding: 0; 
+   
+}
+
+.come{
+    display: flex;
+    padding-left: 6pc;
+    padding-right: 6pc; 
+    padding-top: 1pc;
+    padding-bottom: 1pc;
+    align-items: center;
+    gap: 30pc;
+    position: sticky;
+    background-color: white;
+    box-shadow:  black;
+    margin: 0;
+}
+    
+.jay{
+    font-weight: bold;
+    font-size: 17px;
+    display: flex;
+    gap: 1pc;
+    text-decoration: none;
+    list-style: none;
+    color: black;
+}
+
+.max{
+    font-weight: bolder;
+    font-size: 50px;
+    padding: 1pc 8pc;
+    margin-bottom: 0.2pc;
+}
+#max{
+    font-size: 18px;
+    padding: 1pc 8pc;
+    margin-bottom: 6pc;
+    font-family:'Courier New', Courier, monospace;
+    
+}
+.sharp{
+    color: white;
+    font-weight: bold;
+    font-size: 2.6pc;
+    margin-left: 9pc;
+    padding-right: 9pc;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#boss{
+    font-size: 1.8pc;
+    color: aqua;
+}
+
+.xax{
+    padding: 4pc 10pc;
+    width: 73%;
+    margin-top: -6pc;
+    pa
+}
+.xax:hover{
+     transform: scale(1.1);
+    transition: 3s ease-in-out;
+
+}
+
+.the{
+    background-color: rgb(55, 52, 52);
+}
+.id{
+    padding-left: 9pc;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+#the{
+    display: flex;
+    padding-top: 2em ;
+    gap: 1pc;
+    
+}
+
+.class{
+    background-color: black;
+    color: white;
+    padding-top: 2pc;
+    padding: 3pc 2pc;
+    transition: background 0.3s ease-in-out, transfrorm 0.3s;
+    border-radius: 0.6pc;
+
+}
+.class:hover{
+    background-color: aqua;
+    color: black;
+    transform: scale(1.1);
+    transition: 2s ease;
+}
+.obo{
+    padding: 1pc 1px;
+    margin-bottom: 50pc 30pc;
+    font-size: 20px;
+    font-weight: bolder;
+}
+#obo{
+    background-color: black;
+    color: white;
+    padding-top: 1pc;
+    padding: 2pc 2pc;
+    padding-bottom: 0pc;
+    margin: 1pc 2pc;
+    margin-top: 4pc;
+    margin-bottom: -2pc;
+    border-radius: 7px;
+}
+#obo:hover{
+    background-color: aqua;
+    color: black;
+    transform: scale(1.1);
+     transition: 2s ease;
+}
+.baba{
+    display: flex;
+    margin-top: 5pc;
+    
+}
+button{
+    height: 2pc;
+    padding: 10px 1pc;
+    margin: 0pc 10pc;
+    margin-top: -2.3pc;
+    margin-bottom: 18pc;
+    color: black;
+    background-color: aqua;
+    border: none;
+    font-weight: bolder;
+    cursor: pointer;
+}
+#baba{
+    background-color: black;
+    color: white;
+    margin-left: 24pc;
+    padding: 37px;
+    border-radius: 1.1pc;
+}
+
+.bub:hover{
+    transform: scale(1.1);
+     transition: 1s ease-out;
+
+}
+#bub:hover{
+    transform: scale(1.1);
+     transition: 2s ease-out;
+       
+}
+#baba:hover{
+    background-color: aqua;
+    color: black;
+    transform: scale(1.1);
+     transition: 2s ease;
+
+}
+.Doc{
+    background-color: black;
+    color: white;
+    padding-top: 1pc;
+    padding: 2pc 2pc;
+    padding-bottom: 0pc;
+    margin: 1pc 2pc;
+    margin-top: 4pc;
+    margin-bottom: -2pc;
+    border-radius:1.1pc;
+}
+.Doc:hover{
+    background-color: aqua;
+    color: black;
+    transform: scale(1.1);
+     transition: 2s ease-in-out;
+}
+.mo{
+     font-size: 1.8pc;
+    color: aqua;
+    padding-top: 05pc;
+    padding-bottom: 1pc;
+    
+}
+
+.cl{
+    color: white;
+    font-weight: bold;
+    font-size: 2.6pc;
+    margin-left: 9pc;
+    padding-right: 9pc;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 12pc;
+}
+
+.dd{
+    display: flex;
+    gap: 5pc;
+    margin-top: -8pc;
+    padding-left: 2pc;
+    
+}
+
+.ass{
+    padding-left: 10pc;
+}
+.pa{
+   display: flex;
+    gap: 5pc;
+    margin-top: -29pc;
+    padding-left: 12pc;
+    
+}
+
+.s{
+    height: 40pc;
+}
+.s:hover{
+ transform: scale(1.1);
+     transition: 2s ease-in-out
+}
+
+.key{
+    display: flex;
+    gap: 23em;
+    margin-top: 3pc;
+}
+
+#key{
+    padding-top: 31pc;
+    padding-left: 16pc;
+    font-size: 1.9pc;
+    font-family:'Times New Roman', Times, serif;
+}
+.da:hover{
+    transform: scale(1.1);
+     transition: 2s ease-in-out
+     
+}
+
+.ah:hover{
+    transform: scale(1.1);
+     transition: 2s ease-in-out
+}
+
+.ss{
+    display: flex;
+    justify-content: space-around;
+    margin-left: 11pc;
+}
+#ga{
+    background-color: gray;
+    padding-bottom: 3pc;
+    padding-left: 1pc;
+    padding-right: 2pc;
+    padding-top: 19pc;
+    margin-top: 5pc;
+    margin-bottom: 5pc;
+    
+}
+#ga:hover{
+     background-color: rgba(0, 255, 255, 0.679);
+}
+#ed{
+    background-color: gray;
+    padding-bottom: 3pc;
+    padding-left: 1pc;
+    padding-right: 2pc;
+    padding-top: 19pc;
+    margin-top: 9pc;
+    margin-bottom: 1pc;
+    margin-left: -2pc;
+}
+#ed:hover{
+    background-color: aquamarine;
+}
+
+.na{
+    padding-top: 12pc;
+    padding-right: 10pc;
+}
+
+.hr{
+    font-size: 2.6pc;
+     font-weight: bold;
+     font-family: 'Times New Roman', Times, serif; 
+     padding-top: 3pc;
+     padding-bottom: 1.8pc;
+     padding-left: ;
+}
+
+#hr{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 1.2pc;
+    margin-top: 5pc;
+}
+
+.ka{
+    display: flex;
+
+}
+
+.ree{
+    background-color: gray;
+    padding: 1.3pc;
+    padding-top: 20pc;
+    margin-top: -3pc;
+    margin-left: 14pc;
+    margin-bottom:20pc ;
+}
+
+.ree:hover{
+    background-color: aqua;
+}
+#ee{
+    background-color: gray;
+    padding: 2pc;
+    padding-top:21pc ;
+    margin-top: 4pc;
+    margin-bottom: 14pc;
+    margin-left: 3pc;
+}
+#ee:hover{
+    background-color: aqua;
+}
+.ehh{
+    background-color: aqua;
+    color: black;
+    padding: 1pc;
+    height: 3pc;
+    margin-top: 2pc;
+    border-radius: 2px;
+    font-weight: bold;
+    margin-left: 5pc;
+    
+}
+
+.md{
+    background-color: white;
+    padding: 2pc 12pc;
+}
+
+.line{
+    height: 1px;
+    border-color: aqua;
+    margin: 2pc 55pc;
+    margin-bottom: -4em;
+    padding-left: -450em;
+    /* margin-left: -15em;
+    margin-right: 83em;     */
+    background-color: aqua;
+}
+
+.er{
+    color: aqua;
+    margin-top: 3.5pc;
+    font-size: 1pc;
+    font-weight: bolder; 
+    margin-left: -3pc; 
+    padding-bottom: 3pc;
+}
+
+.ic{
+    font-size: 1.8pc;
+    font-weight: bold;
+    /* margin-left: -3.5pc; */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.for{
+    background-color: aqua;
+    /* margin: 3pc -4pc; */
+    font-weight: bold;
+    padding: 19px 29px;
+    border-radius: 10px
+}
+
+.pic{
+    width: 83pc;
+    padding-inline-start: 6pc;
+    margin-bottom: -6pc;
+}
+
+.emm{
+    background-color: black;
+    padding: 1pc 19pc;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10pc;
+    margin-bottom: -20pc;
+
+}
+
+.zen{
+    margin-top: -20em;
+    background-color: gray;
+    margin: 2pc 9pc;
+    margin-top: -6pc;
+    padding-left: 1pc;
+    height: 10pc;
+    padding: 1pc 5pc;
+    padding-bottom: 2pc;
+    position: absolute;
+    
+}
+.tr{
+    padding: 0.1pc 25pc;
+    color: white;
+    font-size: larger;
+    padding-bottom: 2pc;
+
+}
+.need{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 2pc;   
+    margin-left: -10pc;
+}
+#need{
+    margin-left: -10pc;
+    font-weight: normal;
+}
+li{
+    list-style:none;
+    gap:
+}
+.none{
+    color: aqua;
+    font-size: 1.5pc;
+}
+#nole{
+    color: aqua;
+    font-size: 1.5pc;
+
+}
+.xc{
+    color: aqua;
+    font-size: 1.5pc;
+
+}
